@@ -1,16 +1,16 @@
 {
   "cloudcaptain": {
-    "version": "1.29",
-    "file": "cloudcaptain-1.29.apk",
-    "size": 35845627,
-    "sha256": "345a3bb756d815738d49256f56f488220ade3c898601b67c8f0b57a7dacdc772",
-    "date": "2026-11-28"
+    "version": "1.30",
+    "file": "cloudcaptain-1.30.apk",
+    "size": 35846891,
+    "sha256": "473f96a81cddf965e5876b834053d4d496c2cff923e679a308800a1daf009696",
+    "date": "2026-11-29"
   },
   "cloudsummit": {
-    "version": "1.29",
-    "file": "cloudsummit-1.29.apk",
-    "size": 35835491,
-    "sha256": "3d7696785335911dc3ae9b7083d8c8ad4a043c08b63c767f0ee2ef891a9848a0",
-    "date": "2026-11-28"
+    "version": "1.30",
+    "file": "cloudsummit-1.30.apk",
+    "size": 35836755,
+    "sha256": "2a746433e00e234115daaa5cfdcadb6ce845b9da37f2309535ebf5d097b2fb5f",
+    "date": "2026-11-29"
   }
 }
