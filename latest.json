@@ -14,10 +14,10 @@
     "date": "2026-12-14"
   },
   "sherpa": {
-    "version": "1.5",
-    "file": "sherpa-1.5.apk",
-    "size": 2404722,
-    "sha256": "7c390612438a04a60da4581a641e2241fa548f73af2d4070934e34250654d5e3",
+    "version": "1.5.1",
+    "file": "sherpa-1.5.1.apk",
+    "size": 2404718,
+    "sha256": "099c5dc23f2b97539fbf796a9d273ad7c62186e8369687706a2094a4b6434865",
     "date": "2026-12-22"
   },
   "summitlive": {
