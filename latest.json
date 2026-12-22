@@ -12,5 +12,12 @@
     "size": 35844515,
     "sha256": "e5aa355ca5f0da695f56a0e5b698c221329cd3330e314347a0d0efa758bf6a03",
     "date": "2026-12-14"
+  },
+  "sherpa": {
+    "version": "1.4",
+    "file": "sherpa-1.4.apk",
+    "size": 2338978,
+    "sha256": "d936ddfa6646141a7de56a9928c1be5014c078c22c7786f24317df7e1faf20e6",
+    "date": "2026-12-22"
   }
 }
