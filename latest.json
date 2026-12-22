@@ -21,10 +21,10 @@
     "date": "2026-12-22"
   },
   "summitlive": {
-    "version": "0.2",
-    "file": "summitlive-0.2.apk",
-    "size": 2417165,
-    "sha256": "11355d6abb8551be7d266347766a40ec893269a5293850900b598631edc2b33d",
+    "version": "0.3",
+    "file": "summitlive-0.3.apk",
+    "size": 2630609,
+    "sha256": "c2a1e06c1c03711862623e2625857fd8fb46e3641cf5a886eafe5284efab82a6",
     "date": "2026-12-22"
   }
 }
