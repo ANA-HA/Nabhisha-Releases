@@ -15,11 +15,11 @@
     "movedTo": "summitlive"
   },
   "sherpa": {
-    "version": "1.11.0",
-    "file": "sherpa-1.11.0.apk",
-    "size": 2675732,
-    "sha256": "9baa94a5501e0c5f3cdb8c42433342d2c63b1a0415c6a65f1e96d7f70944b3fb",
-    "date": "2026-12-25"
+    "version": "1.12.0",
+    "file": "sherpa-1.12.0.apk",
+    "size": 2675736,
+    "sha256": "bd7e8d1d9f917f3dec7cc73dfcb5853355f167e5b229efc17f5525d1a771e384",
+    "date": "2026-12-26"
   },
   "summitlive": {
     "version": "2.10.5",
