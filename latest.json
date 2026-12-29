@@ -7,11 +7,11 @@
     "date": "2026-12-29"
   },
   "cloudsummit": {
-    "version": "2.2.11.1",
-    "file": "summitlive-2.11.1.apk",
+    "version": "2.2.11.2",
+    "file": "summitlive-2.11.2.apk",
     "size": 2765293,
-    "sha256": "95beefef3e490533cbfcf181f3756727c33ae7bd3646412d25f76e0706cbe5fc",
-    "date": "2026-12-28",
+    "sha256": "c2820216ff5e4563f9e6e5b594db74fb4e27dbf755a20a430c68ffcd0a991332",
+    "date": "2026-12-29",
     "movedTo": "summitlive"
   },
   "sherpa": {
@@ -22,10 +22,10 @@
     "date": "2026-12-27"
   },
   "summitlive": {
-    "version": "2.11.1",
-    "file": "summitlive-2.11.1.apk",
+    "version": "2.11.2",
+    "file": "summitlive-2.11.2.apk",
     "size": 2765293,
-    "sha256": "95beefef3e490533cbfcf181f3756727c33ae7bd3646412d25f76e0706cbe5fc",
-    "date": "2026-12-28"
+    "sha256": "c2820216ff5e4563f9e6e5b594db74fb4e27dbf755a20a430c68ffcd0a991332",
+    "date": "2026-12-29"
   }
 }
