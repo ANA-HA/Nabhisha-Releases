@@ -1,10 +1,10 @@
 {
   "cloudcaptain": {
-    "version": "2.0.3",
-    "file": "cloudcaptain-2.0.3.apk",
+    "version": "2.0.4",
+    "file": "cloudcaptain-2.0.4.apk",
     "size": 2523338,
-    "sha256": "d7b853832868dec2d46d1c0715bcb5a1d6578d545fb3c153d0331d26a6a29042",
-    "date": "2026-12-28"
+    "sha256": "b32ad3102d9e2a11eaac951459437948eda044a3b4a5828a5a7e29b57d8f92df",
+    "date": "2026-12-29"
   },
   "cloudsummit": {
     "version": "2.2.11.1",
